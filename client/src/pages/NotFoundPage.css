@@ -1,0 +1,46 @@
+.sq-not-found {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+
+.sq-not-found__card {
+  width: 100%;
+  max-width: 480px;
+  padding: var(--space-10) var(--space-8);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.sq-not-found__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-light-blue);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sq-not-found__code {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-teal);
+  letter-spacing: 0.08em;
+}
+
+.sq-not-found__title {
+  font-size: var(--text-2xl);
+}
+
+.sq-not-found__description {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: var(--space-2);
+}
